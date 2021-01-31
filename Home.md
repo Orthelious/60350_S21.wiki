@@ -1,1 +1,2 @@
-Welcome to the 60350_S21 wiki!
+Professional Development for Creative Practices. Spring 2021.
+
