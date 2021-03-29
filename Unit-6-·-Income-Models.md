@@ -335,6 +335,8 @@ In short, I want us to think of revenue generation as "everyday moneymaking." Fi
 
 Revenue generation can also be called *earned income.*  I've chosen to use the broad term revenue generation to help us avoid semantic confusion. 
 
+[![](http://img.youtube.com/vi/Vhz9fGYkYLg/0.jpg)](http://www.youtube.com/watch?v=Vhz9fGYkYLg "")
+
 ##### What is earned income?
 
 > **Earned income** is the value delivered to your business that was the direct result of business transaction—the sale of goods and/or services.
